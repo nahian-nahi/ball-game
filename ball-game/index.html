@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ball Bounce Game</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- WELCOME SCREEN -->
+  <div id="welcome-screen">
+    <div class="welcome-box">
+      <h1>BALL BOUNCE</h1>
+      <p class="tagline">Move the paddle. Catch the ball.<br>Don't let it fall!</p>
+      <button id="start-btn" onclick="startGame()">Get Started</button>
+    </div>
+  </div>
+
+  <!-- GAME SCREEN (hidden at first) -->
+  <div id="game-screen" class="hidden">
+
+    <!-- Top bar: score and lives -->
+    <div id="hud">
+      <div class="hud-block">
+        <span class="hud-label">Score</span>
+        <span class="hud-value" id="score-display">0</span>
+      </div>
+      <div class="hud-block">
+        <span class="hud-label">Lives</span>
+        <div id="hearts">
+          <span class="heart" id="heart-1">&#9829;</span>
+          <span class="heart" id="heart-2">&#9829;</span>
+          <span class="heart" id="heart-3">&#9829;</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- The game canvas (this is where everything is drawn) -->
+    <canvas id="game-canvas"></canvas>
+
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>

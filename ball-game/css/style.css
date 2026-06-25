@@ -1,0 +1,163 @@
+/* =============================================
+   BALL BOUNCE GAME - Styles
+   Dark blue + dark purple theme
+   ============================================= */
+
+/* Reset: remove default margins/padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page background - dark blue/purple gradient */
+body {
+  background: linear-gradient(135deg, #050518 0%, #0d0628 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e2e8f0;
+}
+
+/* .hidden class - used to show/hide screens */
+.hidden {
+  display: none !important;
+}
+
+
+/* ---- WELCOME SCREEN ---- */
+
+#welcome-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.welcome-box {
+  text-align: center;
+  padding: 60px 40px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(124, 58, 237, 0.4);
+  border-radius: 20px;
+  max-width: 420px;
+  width: 90%;
+}
+
+.welcome-box h1 {
+  font-size: 48px;
+  font-weight: 600;
+  color: #c084fc;
+  letter-spacing: 4px;
+  margin-bottom: 16px;
+  /* Soft glow effect */
+  text-shadow: 0 0 30px rgba(124, 58, 237, 0.6);
+}
+
+.tagline {
+  font-size: 16px;
+  color: #94a3b8;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+/* Get Started button */
+#start-btn {
+  background: linear-gradient(135deg, #4f1d96, #1e3a8a);
+  color: #e2e8f0;
+  border: 1px solid #7c3aed;
+  border-radius: 12px;
+  padding: 14px 48px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.2s;
+  letter-spacing: 1px;
+}
+
+#start-btn:hover {
+  background: linear-gradient(135deg, #6d28d9, #1d4ed8);
+  transform: scale(1.05);
+}
+
+#start-btn:active {
+  transform: scale(0.98);
+}
+
+
+/* ---- GAME SCREEN ---- */
+
+#game-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* HUD = Heads Up Display (score + lives bar) */
+#hud {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 16px;
+  padding: 12px 20px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  border-radius: 12px;
+}
+
+.hud-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.hud-label {
+  font-size: 12px;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.hud-value {
+  font-size: 28px;
+  font-weight: 600;
+  color: #c084fc;
+}
+
+/* Hearts for lives */
+#hearts {
+  display: flex;
+  gap: 8px;
+}
+
+.heart {
+  font-size: 24px;
+  color: #f472b6;
+  transition: color 0.3s;
+}
+
+/* When a life is lost, heart turns grey */
+.heart.lost {
+  color: #1f2937;
+}
+
+
+/* ---- GAME CANVAS ---- */
+
+#game-canvas {
+  border: 1px solid rgba(124, 58, 237, 0.4);
+  border-radius: 12px;
+  display: block;
+  background: #070720;
+  cursor: none; /* Hide cursor while playing */
+  max-width: 600px;
+  width: 100%;
+}
